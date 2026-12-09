@@ -36,6 +36,8 @@ export const calculators = [
   { name: 'Business Loan EMI Calculator', path: '/calculator/finance/business-loan', category: 'finance' },
   { name: 'Education Loan EMI Calculator', path: '/calculator/finance/education-loan', category: 'finance' },
   { name: 'Gold Loan Calculator', path: '/calculator/finance/gold-loan', category: 'finance' },
+  { name: 'Home Loan Prepayment Calculator', path: '/calculator/finance/home-loan-prepayment', category: 'finance' },
+  { name: 'Rental Yield Calculator', path: '/calculator/finance/rental-yield', category: 'finance' },
 
   //Health Calculators
   { name: 'BMI Calculator', path: '/calculator/health/bmi', category: 'health' },
@@ -99,6 +101,7 @@ export const calculators = [
   { name: 'Grocery Price Calculator', path: '/calculator/everyday/grocery-price', category: 'everyday' },
   { name: 'Fuel Cost & Mileage Calculator', path: '/calculator/everyday/mileage', category: 'everyday' },
   { name: 'Electricity Bill Calculator', path: '/calculator/everyday/electricity', category: 'everyday' },
+  { name: 'Electricity Bill Calculator (Appliances & Slabs)', path: '/calculator/everyday/electricity-bill-calculator', category: 'everyday' },
   { name: 'Discount Calculator', path: '/calculator/everyday/discount', category: 'everyday' },
   { name: 'Date Calculator', path: '/calculator/everyday/date', category: 'everyday' },
   { name: 'Time Calculator', path: '/calculator/everyday/time-duration', category: 'everyday' },
@@ -144,6 +147,8 @@ export const calculators = [
   { name: 'Cent, Guntha & Bigha Land Converter', path: '/calculator/construction/regional-land', category: 'construction' },
   { name: 'House Construction Cost Estimator', path: '/calculator/construction/construction-cost', category: 'construction' },
   { name: 'Staircase Step & Concrete Calculator', path: '/calculator/construction/staircase-step', category: 'construction' },
+  { name: 'Solar Panel Savings Calculator', path: '/calculator/construction/solar-panel-savings', category: 'construction' },
+  { name: 'Paint Cost Calculator by Room', path: '/calculator/construction/paint-cost', category: 'construction' },
 
   //Engineering Calculators
   { name: ' Ohm\'s Law & Power Calculator', path: '/calculator/engineering/ohms-law-power', category: 'engineering' },
@@ -162,6 +167,7 @@ export const calculators = [
   { name: 'Gear Ratio & RPM Calculator (Mechanical)', path: '/calculator/engineering/gear-ratio-speed', category: 'engineering' },
   { name: 'Transformer Turns Ratio Calculator', path: '/calculator/engineering/transformer-turns-ratio', category: 'engineering' },
   { name: 'Belt Length & Pulley Speed Calculator', path: '/calculator/engineering/belt-length-pulley-speed', category: 'engineering' },
+  { name: 'Water Pump Power Calculator', path: '/calculator/engineering/water-pump-power', category: 'engineering' },
 
   // Fun Calculators
   { name: 'Love Percentage Calculator', path: '/tools/fun-tools/love-percentage', category: 'fun' },

@@ -213,6 +213,17 @@ export default function Content() {
       </section>
 
       {/* --- INTERNAL LINKING / RELATED CALCULATORS --- */}
+      <section className="bg-gray-50 p-6 rounded-xl border border-gray-200">
+        <h3 className="font-bold text-lg text-calc-black mb-3">Plan Prepayments &amp; Property Returns</h3>
+        <div className="flex flex-wrap gap-3">
+          <a href="/calculator/finance/home-loan-prepayment" className="text-sm text-calc-green font-medium hover:underline bg-white px-4 py-2 rounded-md border border-gray-200 shadow-sm">
+            Home Loan Prepayment Calculator
+          </a>
+          <a href="/calculator/finance/rental-yield" className="text-sm text-calc-green font-medium hover:underline bg-white px-4 py-2 rounded-md border border-gray-200 shadow-sm">
+            Rental Yield Calculator
+          </a>
+        </div>
+      </section>
       
       
     </div>

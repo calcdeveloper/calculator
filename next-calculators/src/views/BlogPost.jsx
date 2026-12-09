@@ -53,7 +53,11 @@ export default function BlogPost({ postData }) {
           [&>blockquote]:border-l-4 [&>blockquote]:border-calc-green [&>blockquote]:pl-4 [&>blockquote]:italic [&>blockquote]:text-gray-600
           [&>hr]:my-8 [&>hr]:border-calc-lightGray
           [&>pre]:bg-gray-100 [&>pre]:p-4 [&>pre]:rounded-lg [&>pre]:overflow-x-auto
-          [&>code]:bg-gray-100 [&>code]:px-1 [&>code]:py-0.5 [&>code]:rounded"
+          [&>code]:bg-gray-100 [&>code]:px-1 [&>code]:py-0.5 [&>code]:rounded
+          [&>table]:w-full [&>table]:border-collapse [&>table]:my-6 [&>table]:text-sm [&>table]:border [&>table]:border-calc-lightGray [&>table]:block [&>table]:overflow-x-auto
+          [&_thead]:bg-calc-green [&_thead]:text-white
+          [&_th]:px-4 [&_th]:py-3 [&_th]:text-left [&_th]:font-semibold [&_th]:border-b [&_th]:border-calc-lightGray
+          [&_td]:px-4 [&_td]:py-3 [&_td]:border-b [&_td]:border-calc-lightGray [&_tr:nth-child(even)]:bg-gray-50"
         dangerouslySetInnerHTML={{ __html: htmlContent }}
       />
 

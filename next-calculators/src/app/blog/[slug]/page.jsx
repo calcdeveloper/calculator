@@ -1,6 +1,7 @@
 import BlogPost from "../../../views/BlogPost";
 import { getPostData, getAllPostSlugs } from "@/lib/blog";
-import { createPageMetadata } from "@/utils/seo";
+import { createPageMetadata, createBreadcrumbSchema } from "@/utils/seo";
+import { absoluteUrl, SITE_NAME, SITE_URL } from "@/config/site";
 import { notFound } from "next/navigation";
 
 export const dynamicParams = false;
@@ -40,5 +41,52 @@ export default async function BlogPostPage({ params }) {
     notFound();
   }
 
-  return <BlogPost postData={postData} />;
+  const blogPath = `/blog/${slug}`;
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: postData.title,
+    description: postData.description,
+    datePublished: postData.date,
+    dateModified: postData.date,
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": absoluteUrl(blogPath),
+    },
+    url: absoluteUrl(blogPath),
+    author: {
+      "@type": "Organization",
+      name: SITE_NAME,
+      url: SITE_URL,
+    },
+    publisher: {
+      "@type": "Organization",
+      name: SITE_NAME,
+      url: SITE_URL,
+      logo: {
+        "@type": "ImageObject",
+        url: absoluteUrl("/logo.png"),
+      },
+    },
+    ...(postData.category ? { articleSection: postData.category } : {}),
+    ...(postData.image ? { image: absoluteUrl(postData.image) } : {}),
+  };
+
+  const breadcrumbSchema = createBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Blog", path: "/blog" },
+    { name: postData.title, path: blogPath },
+  ]);
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify([articleSchema, breadcrumbSchema]),
+        }}
+      />
+      <BlogPost postData={postData} />
+    </>
+  );
 }
