@@ -1,6 +1,8 @@
+"use client";
+
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { FileDown, Trash2, RotateCw, Image as ImageIcon, Shield, Hash, Layers, FileText } from 'lucide-react';
+import { FileDown, Trash2, RotateCw, Image as ImageIcon, Shield, Hash, Layers, FileText, ChevronRight } from 'lucide-react';
 
 const allRelatedTools = [
   {
